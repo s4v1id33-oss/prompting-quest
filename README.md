@@ -1,7 +1,7 @@
 # ◈ Prompting Quest
 
 > **Aprende las 7 técnicas de prompting más poderosas jugando con IA real.**  
-> Sin registro · Sin instalación · 100% gratis · Open Source
+> Sin registro · 100% gratis · Open Source
 
 ---
 
