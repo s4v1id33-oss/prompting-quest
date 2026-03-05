@@ -1,0 +1,29 @@
+{
+  "name": "prompting-quest",
+  "version": "5.0.0",
+  "description": "Aprende las 7 técnicas de prompting más poderosas jugando con IA real — estética cyberpunk",
+  "author": "s4v1id33-oss",
+  "license": "MIT",
+  "homepage": "https://github.com/s4v1id33-oss/prompting-quest",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/s4v1id33-oss/prompting-quest.git"
+  },
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
